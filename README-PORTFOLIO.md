@@ -1,22 +1,21 @@
-# Toman Store — versão com portfólio
+# Toman Store — portfólio pessoal
 
-Esta versão acrescenta uma página `projetos.html` e atualiza a apresentação do perfil.
+Este site reúne alguns projetos pessoais, experiências e tecnologias que tenho vindo a estudar. Não é uma agência nem uma loja online: é um espaço para mostrar o meu percurso e aquilo que estou a construir.
 
 ## Projetos apresentados
-- **Kaity** — bot Discord em Python (`discord.py`, Pillow).
-- **Te Amo Lyra** — aplicação C#/.NET 8 que comunica com o cliente Discord por IPC local.
-- **Nexora Studio** — protótipo de site institucional multilíngue; os dados de exemplo e campos legais ainda precisam de ser substituídos antes de o apresentar como site publicado.
+- **Kaity** — bot de Discord em Python, com níveis, cartões gráficos e comandos de moderação.
+- **Toman Presence** — protótipo em C#/.NET 8 para experimentar Discord Rich Presence através de IPC local.
+- **AgendaFlow** — protótipo em Go com interface web e SQLite; ainda está em desenvolvimento.
+- **Nexora Studio** — exercício de site institucional com várias páginas e traduções.
 
-## Perfil técnico
-- Tecnologias usadas nos projetos: Python, C#, .NET 8, HTML, CSS e JavaScript.
-- Também indicado no perfil: PHP e MySQL.
-- Go aparece explicitamente como tecnologia em aprendizagem.
+## Tecnologias
+Python, C#, .NET, HTML, CSS, JavaScript, PHP e MySQL. Go está identificado como tecnologia em aprendizagem.
 
 ## Antes de publicar
-1. Substituir `assets/perfil.webp` por uma fotografia profissional ou avatar de marca que te represente claramente.
-2. Preencher os links reais de GitHub, Discord e e-mail em `js/perfil.js`.
-3. Acrescentar links para os repositórios de cada projeto quando estiverem públicos.
-4. Confirmar os dados e textos da página de contacto e das informações legais.
-5. Testar as quatro línguas e os modos claro/escuro num navegador de computador e num telemóvel.
+1. Confirma que a fotografia em `assets/perfil.webp` é a que queres apresentar.
+2. Revê o email e o link Discord em `js/perfil.js`.
+3. Acrescenta os links dos repositórios quando estiverem públicos.
+4. Confirma os textos da página de privacidade e as informações legais aplicáveis.
+5. Testa os quatro idiomas e os modos claro/escuro.
 
-Não foram inventados endereços, repositórios ou links públicos.
+Alguns projetos foram desenvolvidos com apoio de ferramentas de IA. As descrições procuram indicar o que cada projeto faz e em que estado se encontra, sem apresentar protótipos como produtos finalizados.

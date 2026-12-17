@@ -2,7 +2,7 @@
 window.tomanProfile = {
   nick: "Black",
   photo: "assets/perfil.webp",
-  email: "robinsoncorreia2008@gmail.com",
+  email: "blaacktoman@gmail.com",
   discord: "https://discord.com/users/784832679552090142",
   linkedin: "",
   github: "",
