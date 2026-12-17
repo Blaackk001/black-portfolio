@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17151a">
+<title>Loja | Toman Store</title>
+<meta name="description" content="Loja de sites, aplicativos, bots de Discord, Rich Presence, botões e jogos.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body data-page="shop">
+<header><div class="nav"><a class="logo" href="index.html">Toman<span>.</span>Store</a><nav class="primary-nav"><a href="index.html" data-i18n="n_home">Início</a><a href="loja.html" data-i18n="n_shop">Loja</a><a href="projetos.html" data-i18n="n_projects">Projetos</a><a href="servicos.html" data-i18n="n_serv">Serviços</a><a href="sobre.html" data-i18n="n_about">Sobre</a><a href="seguranca.html" data-i18n="n_sec">Segurança</a><a href="contato.html" data-i18n="n_contact">Contato</a></nav>
+<select id="lang" class="lang" aria-label="Language"><option value="pt">Português</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro">
+  <svg class="theme-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 15.2A9 9 0 0 1 8.8 3.2 9 9 0 1 0 20.8 15.2Z"/></svg>
+  <svg class="theme-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button></div></header>
+<main class="shop-page">
+  <h1 class="page-title" data-i18n="n_shop">Loja</h1>
+  <p class="page-lead" data-i18n="shop_p">Escolha um produto e peça o seu. Preços sob orçamento.</p>
+  <nav class="section-nav shop-nav" aria-labelledby="shop-nav-title">
+    <span class="visually-hidden" id="shop-nav-title" data-i18n="shop_categories">Categorias da loja</span>
+    <a href="#discord"><img class="discord-mark" src="assets/icons/discord.svg" alt="" width="24" height="24"><span data-i18n="shop_discord">Discord</span></a>
+    <a href="#web"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#web"/></svg><span data-i18n="shop_web">Sites e apps</span></a>
+    <a href="#jogos"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#game"/></svg><span data-i18n="c_games">Jogos</span></a>
+  </nav>
+  <section class="collection collection-discord" id="discord" aria-labelledby="title-discord">
+    <div class="collection-hero">
+      <div class="collection-copy">
+        <div class="collection-icon" data-collection-icon><img class="discord-mark" src="assets/icons/discord.svg" alt="" width="24" height="24"></div>
+        <h2 data-reveal id="title-discord" data-i18n="shop_discord">Discord</h2>
+        <p data-i18n="shop_about_discord">Bots, Rich Presence e painéis para o seu servidor.</p>
+      </div>
+      <figure class="collection-demo">
+        <div class="demo-display discord-demo">
+          <div class="demo-message"><span class="demo-mark"><img class="discord-mark" src="assets/icons/discord.svg" alt="" width="24" height="24"></span><span><strong>Toman Bot</strong><small data-i18n="shop_demo_command">Comando de boas-vindas</small></span></div>
+          <div class="demo-command"><code>/welcome</code><button type="button" class="demo-button" data-demo-button data-demo="discord" data-i18n="demo_run" hidden>Executar</button></div>
+          <div aria-live="polite"><p class="demo-output" data-i18n="demo_discord_answer" hidden>Bem-vindo! Seu acesso ao servidor está pronto.</p></div>
+        </div>
+        <figcaption data-i18n="shop_demo">Demonstração ilustrativa</figcaption>
+      </figure>
+    </div>
+    <div class="product-grid">
+      <article class="card product" data-reveal="1">
+        <div class="product-title"><img class="discord-mark" src="assets/icons/discord.svg" alt="" width="21" height="21"><h3 data-i18n="p3">Bot de Discord</h3></div>
+        <ul><li data-i18n="i7">Moderação, logs, níveis</li><li data-i18n="i8">Comandos e botões</li><li data-i18n="i9">Guia de instalação</li></ul>
+        <div class="product-action"><span data-i18n="price">Sob orçamento</span><a class="btn alt" href="contato.html" data-i18n="b_quote">Pedir orçamento</a></div>
+      </article>
+      <article class="card product" data-reveal="2">
+        <div class="product-title"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#code"/></svg><h3 data-i18n="p4">Rich Presence</h3></div>
+        <ul><li data-i18n="i10">Atividade personalizada</li><li data-i18n="i11">Programa para Windows</li><li data-i18n="i12">Fácil de iniciar</li></ul>
+        <div class="product-action"><span data-i18n="price">Sob orçamento</span><a class="btn alt" href="contato.html" data-i18n="b_quote">Pedir orçamento</a></div>
+      </article>
+      <article class="card product" data-reveal="3">
+        <div class="product-title"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#link"/></svg><h3 data-i18n="p5">Botões e links</h3></div>
+        <ul><li data-i18n="i13">Painéis com botões</li><li data-i18n="i14">Links e convites estilizados</li><li data-i18n="i15">Integração com o servidor</li></ul>
+        <div class="product-action"><span data-i18n="price">Sob orçamento</span><a class="btn alt" href="contato.html" data-i18n="b_quote">Pedir orçamento</a></div>
+      </article>
+    </div>
+  </section>
+  <section class="collection collection-web" id="web" aria-labelledby="title-web">
+    <div class="collection-hero">
+      <div class="collection-copy">
+        <div class="collection-icon" data-collection-icon><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#web"/></svg></div>
+        <h2 data-reveal id="title-web" data-i18n="shop_web">Sites e apps</h2>
+        <p data-i18n="shop_about_web">Sites responsivos e aplicativos sob medida.</p>
+      </div>
+      <figure class="collection-demo">
+        <div class="demo-display web-demo">
+          <div class="site-window" aria-hidden="true"><div class="window-bar"><i></i><i></i><i></i></div><div class="site-mock"><div><i></i><i></i><i></i></div><b></b></div></div>
+          <button type="button" class="demo-button" data-demo-button data-demo="web" data-i18n="demo_mobile" hidden>Ver no celular</button>
+        </div>
+        <figcaption data-i18n="shop_demo">Demonstração ilustrativa</figcaption>
+      </figure>
+    </div>
+    <div class="product-grid">
+      <article class="card product" data-reveal="1">
+        <div class="product-title"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#web"/></svg><h3 data-i18n="p1">Site profissional</h3></div>
+        <ul><li data-i18n="i1">Design responsivo</li><li data-i18n="i2">Páginas à medida</li><li data-i18n="i3">HTTPS e boas práticas</li></ul>
+        <div class="product-action"><span data-i18n="price">Sob orçamento</span><a class="btn alt" href="contato.html" data-i18n="b_quote">Pedir orçamento</a></div>
+      </article>
+      <article class="card product" data-reveal="2">
+        <div class="product-title"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#app"/></svg><h3 data-i18n="p2">Aplicativo</h3></div>
+        <ul><li data-i18n="i4">Android, Windows ou web app</li><li data-i18n="i5">Interface limpa</li><li data-i18n="i6">Código entregue</li></ul>
+        <div class="product-action"><span data-i18n="price">Sob orçamento</span><a class="btn alt" href="contato.html" data-i18n="b_quote">Pedir orçamento</a></div>
+      </article>
+    </div>
+  </section>
+  <section class="collection collection-jogos" id="jogos" aria-labelledby="title-jogos">
+    <div class="collection-hero">
+      <div class="collection-copy">
+        <div class="collection-icon" data-collection-icon><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#game"/></svg></div>
+        <h2 data-reveal id="title-jogos" data-i18n="c_games">Jogos</h2>
+        <p data-i18n="shop_about_jogos">Protótipos e jogos para web ou desktop.</p>
+      </div>
+      <figure class="collection-demo">
+        <div class="demo-display game-demo">
+          <div class="game-canvas" aria-hidden="true"><div class="game-floor"></div><div class="game-player"></div><div class="game-coin">✦</div></div>
+          <div class="game-controls"><button type="button" class="demo-button" data-demo-button data-demo="game" data-i18n="demo_jump" hidden>Pular</button><span role="status"><span class="game-score" data-i18n="demo_point" hidden>+1 ponto</span></span></div>
+        </div>
+        <figcaption data-i18n="shop_demo">Demonstração ilustrativa</figcaption>
+      </figure>
+    </div>
+    <div class="product-grid">
+      <article class="card product" data-reveal="1">
+        <div class="product-title"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#game"/></svg><h3 data-i18n="p6">Jogos</h3></div>
+        <ul><li data-i18n="i16">Jogos simples e protótipos</li><li data-i18n="i17">Web ou desktop</li><li data-i18n="i18">Conceito à medida</li></ul>
+        <div class="product-action"><span data-i18n="price">Sob orçamento</span><a class="btn alt" href="contato.html" data-i18n="b_quote">Pedir orçamento</a></div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© <span id="year">2026</span> Toman Store</span>
+    <div class="footer-links">
+      <a href="contato.html" data-i18n="b_quote">Pedir orçamento</a>
+      <a href="seguranca.html#privacidade" data-i18n="footer_legal">Privacidade e termos</a>
+      <button type="button" id="cookie-settings" aria-controls="cookie-panel" aria-expanded="false" data-i18n="cookie_settings" hidden>Preferências de cookies</button>
+    </div>
+  </div>
+</footer>
+<script src="js/preferencias.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/studio.js" defer></script>
+</body>
+</html>

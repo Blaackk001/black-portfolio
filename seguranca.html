@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17151a">
+<title>Segurança e privacidade | Toman Store</title>
+<meta name="description" content="Como protegemos segredos, permissões e dependências em cada entrega.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="sec">
+<header><div class="nav"><a class="logo" href="index.html">Toman<span>.</span>Store</a><nav class="primary-nav"><a href="index.html" data-i18n="n_home">Início</a><a href="loja.html" data-i18n="n_shop">Loja</a><a href="projetos.html" data-i18n="n_projects">Projetos</a><a href="servicos.html" data-i18n="n_serv">Serviços</a><a href="sobre.html" data-i18n="n_about">Sobre</a><a href="seguranca.html" data-i18n="n_sec">Segurança</a><a href="contato.html" data-i18n="n_contact">Contato</a></nav>
+<select id="lang" class="lang" aria-label="Language"><option value="pt">Português</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro">
+  <svg class="theme-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 15.2A9 9 0 0 1 8.8 3.2 9 9 0 1 0 20.8 15.2Z"/></svg>
+  <svg class="theme-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button></div></header>
+<main>
+  <h1 class="page-title" data-i18n="g_h">Segurança e privacidade</h1>
+  <p class="page-lead" data-i18n="g_intro">Como protegemos os projetos, usamos dados e combinamos as condições de cada serviço.</p>
+  <nav class="section-nav" aria-labelledby="legal-navigation">
+    <span class="visually-hidden" id="legal-navigation" data-i18n="legal_navigation">Nesta página</span>
+    <a href="#seguranca"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#shield"/></svg><span data-i18n="n_sec">Segurança</span></a>
+    <a href="#privacidade"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#eye"/></svg><span data-i18n="privacy_title">Privacidade</span></a>
+    <a href="#cookies"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#sliders"/></svg><span data-i18n="cookie_title">Cookies e preferências</span></a>
+    <a href="#termos"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#document"/></svg><span data-i18n="terms_title">Termos e condições</span></a>
+  </nav>
+
+  <section class="legal-section" id="seguranca" aria-labelledby="security-title">
+    <h2 id="security-title" data-i18n="security_title">Segurança nos projetos</h2>
+    <div class="grid">
+      <article class="card" data-reveal="1"><span class="card-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#key"/></svg></span><h3 data-i18n="g1h">Segredos protegidos</h3><p data-i18n="g1p">Tokens e chaves ficam fora do código, em variáveis de ambiente.</p></article>
+      <article class="card" data-reveal="2"><span class="card-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#sliders"/></svg></span><h3 data-i18n="g2h">Permissões mínimas</h3><p data-i18n="g2p">Os bots recebem só as permissões de que realmente precisam.</p></article>
+      <article class="card" data-reveal="3"><span class="card-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#box"/></svg></span><h3 data-i18n="g3h">Dependências atualizadas</h3><p data-i18n="g3p">Verificamos pacotes e vulnerabilidades conhecidas.</p></article>
+      <article class="card" data-reveal="4"><span class="card-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#lock"/></svg></span><h3 data-i18n="g4h">HTTPS sempre</h3><p data-i18n="g4p">Todos os sites são entregues com ligação segura.</p></article>
+    </div>
+    <p><a class="text-link" href="contato.html" data-i18n="security_report">Comunicar uma falha de segurança</a></p>
+  </section>
+
+  <section class="legal-section" data-reveal id="privacidade" aria-labelledby="privacy-title">
+    <h2 id="privacy-title" data-i18n="privacy_title">Privacidade</h2>
+    <p data-i18n="privacy_operation">A Toman Store opera na Bélgica e atende em português, inglês, francês e espanhol.</p>
+    <dl class="business-details">
+      <div data-profile-field hidden><dt data-i18n="legal_name">Responsável pelo tratamento</dt><dd data-profile-text="legalName"></dd></div>
+      <div data-profile-field hidden><dt data-i18n="legal_address">Endereço comercial</dt><dd data-profile-text="businessAddress"></dd></div>
+      <div data-profile-field hidden><dt data-i18n="legal_number">Número de empresa (BCE/KBO)</dt><dd data-profile-text="enterpriseNumber"></dd></div>
+      <div data-profile-field hidden><dt data-i18n="legal_vat">Número de IVA</dt><dd data-profile-text="vatNumber"></dd></div>
+    </dl>
+    <p data-i18n="privacy_processing">Ao entrar em contato, você escolhe o que enviar. Usamos seus dados de contato e o conteúdo da mensagem para responder, preparar um orçamento a seu pedido e executar o serviço se for contratado. Conservamos as informações pelo tempo necessário ao atendimento e às obrigações legais aplicáveis.</p>
+    <p data-i18n="privacy_links">Redes sociais e serviços de mensagens têm suas próprias políticas de privacidade quando você os acessa.</p>
+    <p data-i18n="privacy_rights">Para exercer seus direitos sobre os dados, como acesso, correção ou exclusão quando cabível, use o nosso canal de contato. Você também pode apresentar uma reclamação à Autoridade de Proteção de Dados da Bélgica.</p>
+    <div class="legal-links">
+      <a href="contato.html" class="text-link" data-contact-placeholder data-i18n="n_contact">Contato</a>
+      <a class="text-link" data-contact-link="email" hidden><span data-email-address></span></a>
+      <a class="text-link" href="https://www.dataprotectionauthority.be/citoyen" data-i18n="privacy_authority">Autoridade de Proteção de Dados da Bélgica</a>
+    </div>
+  </section>
+
+  <section class="legal-section" data-reveal id="cookies" aria-labelledby="cookies-title">
+    <h2 id="cookies-title" data-i18n="cookie_title">Cookies e preferências</h2>
+    <p data-i18n="cookie_policy_choice">O cookie toman-consent-v1 lembra sua escolha por até 180 dias. Nesta versão do site, não usamos cookies de publicidade ou analytics.</p>
+    <p data-i18n="cookie_policy_storage">Se você mudar o tema ou o idioma, o navegador lembra a escolha durante a sessão. Com sua autorização, a preferência fica no armazenamento local para próximas visitas.</p>
+    <p data-i18n="cookie_policy_change">Abra «Preferências de cookies» no rodapé para alterar sua escolha. Ao selecionar «Só essenciais», removemos do armazenamento local as preferências persistentes de tema e idioma.</p>
+  </section>
+
+  <section class="legal-section" data-reveal id="termos" aria-labelledby="terms-title">
+    <h2 id="terms-title" data-i18n="terms_title">Termos e condições</h2>
+    <p data-i18n="terms_quote">O site apresenta serviços sob orçamento. O pedido de orçamento é gratuito e sem compromisso. A proposta escrita informa o escopo, o preço total, os impostos aplicáveis, o prazo e as condições de pagamento antes da contratação.</p>
+    <p data-i18n="terms_delivery">A proposta define os arquivos a entregar, licenças, direitos de uso e condições de suporte. Componentes de terceiros seguem suas próprias licenças.</p>
+    <p data-i18n="terms_rights">Os direitos legais do consumidor, incluindo o direito de retratação quando aplicável, ficam preservados. A proposta informa as condições de cancelamento ou retratação pertinentes ao serviço contratado.</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© <span id="year">2026</span> Toman Store</span>
+    <div class="footer-links">
+      <a href="contato.html" data-i18n="b_quote">Pedir orçamento</a>
+      <a href="seguranca.html#privacidade" data-i18n="footer_legal">Privacidade e termos</a>
+      <button type="button" id="cookie-settings" aria-controls="cookie-panel" aria-expanded="false" data-i18n="cookie_settings" hidden>Preferências de cookies</button>
+    </div>
+  </div>
+</footer>
+<script src="js/preferencias.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/perfil.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17151a">
+<title>Sobre | Toman Store</title>
+<meta name="description" content="Perfil de estudante de desenvolvimento de software, projetos pessoais e tecnologias em aprendizagem.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+<header><div class="nav"><a class="logo" href="index.html">Toman<span>.</span>Store</a><nav class="primary-nav"><a href="index.html" data-i18n="n_home">Início</a><a href="loja.html" data-i18n="n_shop">Loja</a><a href="projetos.html" data-i18n="n_projects">Projetos</a><a href="servicos.html" data-i18n="n_serv">Serviços</a><a href="sobre.html" data-i18n="n_about">Sobre</a><a href="seguranca.html" data-i18n="n_sec">Segurança</a><a href="contato.html" data-i18n="n_contact">Contato</a></nav>
+<select id="lang" class="lang" aria-label="Language"><option value="pt">Português</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro">
+  <svg class="theme-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 15.2A9 9 0 0 1 8.8 3.2 9 9 0 1 0 20.8 15.2Z"/></svg>
+  <svg class="theme-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button></div></header>
+<main class="about-page">
+  <h1 class="page-title" data-i18n="a_h">Sobre mim</h1>
+  <div class="about-grid">
+    <article class="profile-card" data-reveal aria-labelledby="profile-name">
+      <div class="profile-cover" aria-hidden="true"></div>
+      <div class="profile-body">
+        <img class="profile-photo" data-profile-photo src="assets/perfil.webp" width="120" height="120" alt="">
+        <h2 id="profile-name" data-profile-field data-profile-text="nick">!             Black</h2>
+        <p class="profile-role" data-i18n="profile_role">Estudante de Desenvolvimento de Software | Python, C#/.NET e Web</p>
+        <a class="text-link profile-contact" href="contato.html" data-i18n="profile_contact">Entre em contato</a>
+      </div>
+    </article>
+
+    <section class="about-intro" aria-labelledby="about-work">
+      <h2 id="about-work" data-i18n="a_work">O que eu desenvolvo</h2>
+      <p data-i18n="a_txt">Na Toman Store, desenvolvo sites, aplicativos, bots e Rich Presence para Discord, integrações e jogos. Uso IA para acelerar o trabalho e reviso e testo cada entrega.</p>
+      <h3 class="stack-title" data-i18n="a_stack">Tecnologias que utilizo</h3>
+      <ul class="tech-grid" role="list">
+        <li class="tech-card " data-reveal><img src="assets/icons/python.svg" width="32" height="32" loading="lazy" alt=""><span>Python</span></li>
+        <li class="tech-card " data-reveal><img src="assets/icons/csharp.svg" width="32" height="32" loading="lazy" alt=""><span>C#</span></li>
+        <li class="tech-card " data-reveal><img src="assets/icons/dot-net.svg" width="32" height="32" loading="lazy" alt=""><span>.NET</span></li>
+        <li class="tech-card " data-reveal><img src="assets/icons/html5.svg" width="32" height="32" loading="lazy" alt=""><span>HTML5</span></li>
+        <li class="tech-card " data-reveal><img src="assets/icons/css3.svg" width="32" height="32" loading="lazy" alt=""><span>CSS3</span></li>
+        <li class="tech-card " data-reveal><img src="assets/icons/javascript.svg" width="32" height="32" loading="lazy" alt=""><span>JavaScript</span></li>
+        <li class="tech-card " data-reveal><img src="assets/icons/php.svg" width="32" height="32" loading="lazy" alt=""><span>PHP</span></li>
+        <li class="tech-card " data-reveal><img src="assets/icons/mysql.svg" width="32" height="32" loading="lazy" alt=""><span>MySQL</span></li>
+        <li class="tech-card is-learning" data-reveal><img src="assets/icons/go.svg" width="32" height="32" loading="lazy" alt=""><span>Go</span></li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="about-notes">
+    <section data-reveal>
+      <h2 data-i18n="a_h1">Como uso IA</h2>
+      <p data-i18n="a_p1">Uso IA para explorar soluções e acelerar a escrita de código. Eu tomo as decisões, testo as funcionalidades e corrijo o que for preciso.</p>
+    </section>
+    <section data-reveal="2">
+      <h2 data-i18n="a_h2">Limites dos projetos</h2>
+      <p data-i18n="a_p2">Aceito projetos legítimos. Não desenvolvo malware, selfbots, ferramentas de roubo de contas ou outros sistemas feitos para prejudicar pessoas.</p>
+    </section>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© <span id="year">2026</span> Toman Store</span>
+    <div class="footer-links">
+      <a href="contato.html" data-i18n="b_quote">Pedir orçamento</a>
+      <a href="seguranca.html#privacidade" data-i18n="footer_legal">Privacidade e termos</a>
+      <button type="button" id="cookie-settings" aria-controls="cookie-panel" aria-expanded="false" data-i18n="cookie_settings" hidden>Preferências de cookies</button>
+    </div>
+  </div>
+</footer>
+<script src="js/preferencias.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/perfil.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

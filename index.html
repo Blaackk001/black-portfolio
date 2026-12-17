@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17151a">
+<title>Início | Toman Store</title>
+<meta name="description" content="Sites, aplicativos, bots de Discord e jogos feitos com apoio de IA e revisão humana.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body data-page="home">
+<header><div class="nav"><a class="logo" href="index.html">Toman<span>.</span>Store</a><nav class="primary-nav"><a href="index.html" data-i18n="n_home">Início</a><a href="loja.html" data-i18n="n_shop">Loja</a><a href="projetos.html" data-i18n="n_projects">Projetos</a><a href="servicos.html" data-i18n="n_serv">Serviços</a><a href="sobre.html" data-i18n="n_about">Sobre</a><a href="seguranca.html" data-i18n="n_sec">Segurança</a><a href="contato.html" data-i18n="n_contact">Contato</a></nav>
+<select id="lang" class="lang" aria-label="Language"><option value="pt">Português</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro">
+  <svg class="theme-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 15.2A9 9 0 0 1 8.8 3.2 9 9 0 1 0 20.8 15.2Z"/></svg>
+  <svg class="theme-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button></div></header>
+<main class="home-page">
+  <section class="home-hero" aria-labelledby="home-title">
+    <div class="home-hero-copy">
+      <h1 id="home-title"><span data-i18n="home_headline">Sites, apps e bots</span> <span class="grad" data-i18n="home_headline_accent">sob medida.</span></h1>
+      <p class="page-lead" data-i18n="home_intro">A Toman Store desenvolve sites, aplicativos, bots de Discord e jogos com apoio de IA, revisão humana e testes antes da entrega.</p>
+      <div class="home-actions">
+        <a class="btn" href="projetos.html" data-i18n="home_projects">Ver projetos</a>
+        <a class="btn alt" href="sobre.html" data-i18n="home_explore">Sobre mim</a>
+      </div>
+    </div>
+
+    <figure class="home-preview collection-discord" data-reveal="2">
+      <div class="home-workspace">
+        <div class="home-window-bar window-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="home-demo-layout">
+          <div class="home-demo-rail" aria-hidden="true"><span><img class="discord-mark" src="assets/icons/discord.svg" alt="" width="24" height="24"></span><span><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#chat"/></svg></span><span><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#sliders"/></svg></span></div>
+          <div class="home-demo-main">
+            <div class="home-demo-channel"><span aria-hidden="true">#</span><span data-i18n="home_demo_channel">boas-vindas</span></div>
+            <div class="demo-display discord-demo home-discord-demo">
+              <div class="demo-message"><span class="demo-mark"><img class="discord-mark" src="assets/icons/discord.svg" alt="" width="24" height="24"></span><span><strong>Toman Bot</strong><small data-i18n="shop_demo_command">Comando de boas-vindas</small></span></div>
+              <div class="demo-command"><code>/welcome</code><button type="button" class="demo-button" data-demo-button data-demo="discord" data-i18n="demo_run" hidden>Executar</button></div>
+              <div aria-live="polite" class="home-demo-output"><p class="demo-output" data-i18n="demo_discord_answer" hidden>Bem-vindo! Seu acesso ao servidor está pronto.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <figcaption data-i18n="shop_demo">Demonstração ilustrativa</figcaption>
+    </figure>
+  </section>
+
+  <section class="home-section" id="solucoes" aria-labelledby="solutions-title">
+    <h2 id="solutions-title" data-reveal data-i18n="home_solutions">O que você pode criar</h2>
+    <div class="home-collections">
+      <a class="home-collection collection-discord" href="projetos.html#kaity" data-reveal="1">
+        <span class="home-collection-icon"><img class="discord-mark" src="assets/icons/discord.svg" alt="" width="24" height="24"></span>
+        <h3 data-i18n="home_area_discord">Bots de Discord</h3>
+        <p data-i18n="home_area_discord_desc">Bots de comunidade, níveis, comandos e moderação.</p>
+        <span class="home-collection-arrow"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#arrow"/></svg></span>
+      </a>
+      <a class="home-collection collection-web" href="projetos.html#nexora" data-reveal="2">
+        <span class="home-collection-icon"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#web"/></svg></span>
+        <h3 data-i18n="home_area_web">Desenvolvimento web</h3>
+        <p data-i18n="home_area_web_desc">Sites, interfaces e páginas com vários idiomas.</p>
+        <span class="home-collection-arrow"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#arrow"/></svg></span>
+      </a>
+      <a class="home-collection collection-jogos" href="projetos.html#lyra" data-reveal="3">
+        <span class="home-collection-icon"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#code"/></svg></span>
+        <h3 data-i18n="home_area_desktop">Aplicações desktop</h3>
+        <p data-i18n="home_area_desktop_desc">Ferramentas para Windows e integrações com aplicações.</p>
+        <span class="home-collection-arrow"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#arrow"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="home-section" aria-labelledby="home-process-title">
+    <div class="home-section-heading" data-reveal>
+      <h2 id="home-process-title" data-i18n="process_title">Do pedido à entrega</h2>
+      <a class="text-link" href="servicos.html" data-i18n="home_process_link">Ver a demonstração</a>
+    </div>
+    <ol class="home-steps" role="list">
+      <li data-reveal="1"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#chat"/></svg><span data-i18n="t1h">1. Conversa</span></li>
+      <li data-reveal="2"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#code"/></svg><span data-i18n="t2h">2. Criação</span></li>
+      <li data-reveal="3"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#test"/></svg><span data-i18n="t3h">3. Testes</span></li>
+      <li data-reveal="4"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#box"/></svg><span data-i18n="t4h">4. Entrega</span></li>
+    </ol>
+    <div class="grid home-values">
+      <article class="card" data-reveal="1"><span class="card-icon"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#bolt"/></svg></span><h3 data-i18n="v1h">Entrega ágil</h3><p data-i18n="v1p">A IA acelera o código; nós definimos, testamos e corrigimos.</p></article>
+      <article class="card" data-reveal="2"><span class="card-icon"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#eye"/></svg></span><h3 data-i18n="v2h">Transparência total</h3><p data-i18n="v2p">Sem esconder o método: usamos IA em todo o desenvolvimento.</p></article>
+      <article class="card" data-reveal="3"><span class="card-icon"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#lock"/></svg></span><h3 data-i18n="v3h">Segurança desde o início</h3><p data-i18n="v3p">Sem segredos expostos, dependências atualizadas e boas práticas.</p></article>
+    </div>
+  </section>
+
+  <section class="home-section home-person" aria-labelledby="home-person-title" data-reveal>
+    <img class="home-person-photo" src="assets/perfil.webp" data-profile-photo width="112" height="112" loading="lazy" alt="">
+    <div>
+      <h2 id="home-person-title" data-profile-field data-profile-text="nick">Black</h2>
+      <p data-i18n="profile_role">Estudante de Desenvolvimento de Software | Python, C#/.NET e Web</p>
+    </div>
+    <a class="btn alt" href="sobre.html" data-i18n="home_about_link">Conhecer o perfil</a>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© <span id="year">2026</span> Toman Store</span>
+    <div class="footer-links">
+      <a href="contato.html" data-i18n="b_quote">Pedir orçamento</a>
+      <a href="seguranca.html#privacidade" data-i18n="footer_legal">Privacidade e termos</a>
+      <button type="button" id="cookie-settings" aria-controls="cookie-panel" aria-expanded="false" data-i18n="cookie_settings" hidden>Preferências de cookies</button>
+    </div>
+  </div>
+</footer>
+<script src="js/preferencias.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/perfil.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/studio.js" defer></script>
+</body>
+</html>

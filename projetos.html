@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17151a">
+<title>Projetos | Toman Store</title>
+<meta name="description" content="Projetos pessoais de desenvolvimento de software, bots para Discord e aplicações.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="projects">
+<header><div class="nav"><a class="logo" href="index.html">Toman<span>.</span>Store</a><nav class="primary-nav"><a href="index.html" data-i18n="n_home">Início</a><a href="loja.html" data-i18n="n_shop">Loja</a><a href="projetos.html" data-i18n="n_projects">Projetos</a><a href="servicos.html" data-i18n="n_serv">Serviços</a><a href="sobre.html" data-i18n="n_about">Sobre</a><a href="seguranca.html" data-i18n="n_sec">Segurança</a><a href="contato.html" data-i18n="n_contact">Contato</a></nav>
+<select id="lang" class="lang" aria-label="Language"><option value="pt">Português</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro">
+  <svg class="theme-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 15.2A9 9 0 0 1 8.8 3.2 9 9 0 1 0 20.8 15.2Z"/></svg>
+  <svg class="theme-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button></div></header>
+<main class="projects-page">
+  <div class="projects-heading">
+    <h1 class="page-title" data-i18n="p_h">Projetos e experiências</h1>
+    <p class="page-lead" data-i18n="p_lead">Uma seleção de projetos pessoais que mostram o que tenho vindo a construir e as tecnologias que estou a praticar.</p>
+  </div>
+  <div class="project-grid">
+    <article class="project-card" id="kaity" data-reveal>
+      <div class="project-cover cover-kaity" aria-hidden="true">
+        <div class="project-window"><span></span><span></span><span></span></div>
+        <div class="project-cover-center"><span class="project-symbol">K</span><span class="project-cover-line"></span><span class="project-cover-line short"></span></div>
+      </div>
+      <div class="project-content">
+        <div class="project-overline"><span class="project-status" data-i18n="p_personal">Projeto pessoal</span><span class="project-type" data-i18n="p_kaity_type">Bot para Discord</span></div>
+        <h2 data-i18n="p_kaity_title">Kaity — bot de comunidade</h2>
+        <p data-i18n="p_kaity_desc">Bot desenvolvido em Python com sistema de níveis baseado em mensagens e atividade de voz, cartões gráficos de nível, comandos de moderação, gestão de permissões e ferramentas de apoio à comunidade.</p>
+        <div class="project-tech-label" data-i18n="p_tags">Tecnologias</div>
+        <ul class="project-tags" role="list"><li><img src="assets/icons/python.svg" alt="" width="18" height="18" loading="lazy"><span>Python</span></li><li><img src="assets/icons/discord-py.svg" alt="" width="18" height="18" loading="lazy"><span>discord.py</span></li><li><img src="assets/icons/pillow.svg" alt="" width="18" height="18" loading="lazy"><span>Pillow</span></li><li><img src="assets/icons/json.svg" alt="" width="18" height="18" loading="lazy"><span>JSON</span></li></ul>
+      </div>
+    </article>
+    <article class="project-card" id="toman-presence" data-reveal="2">
+      <div class="project-cover cover-lyra" aria-hidden="true">
+        <div class="project-window"><span></span><span></span><span></span></div>
+        <div class="project-cover-center"><span class="project-symbol">C#</span><span class="project-cover-line"></span><span class="project-cover-line short"></span></div>
+      </div>
+      <div class="project-content">
+        <div class="project-overline"><span class="project-status" data-i18n="p_personal">Projeto pessoal</span><span class="project-type" data-i18n="p_lyra_type">Aplicação desktop</span></div>
+        <h2 data-i18n="p_lyra_title">Toman Store — Discord Rich Presence</h2>
+        <p data-i18n="p_lyra_desc">Aplicação de consola em C#/.NET 8 que comunica com o cliente Discord através do IPC local, atualiza a atividade Rich Presence, alterna imagens e tenta reconectar quando a ligação cai.</p>
+        <p class="project-disclaimer" data-i18n="p_lyra_note">A apresentação do tipo de atividade pode variar consoante a versão do cliente Discord.</p>
+        <div class="project-tech-label" data-i18n="p_tags">Tecnologias</div>
+        <ul class="project-tags" role="list"><li><img src="assets/icons/csharp.svg" alt="" width="18" height="18" loading="lazy"><span>C#</span></li><li><img src="assets/icons/dot-net.svg" alt="" width="18" height="18" loading="lazy"><span>.NET 8</span></li><li><img src="assets/icons/discord-ipc.svg" alt="" width="18" height="18" loading="lazy"><span>Discord IPC</span></li><li><img src="assets/icons/json.svg" alt="" width="18" height="18" loading="lazy"><span>JSON</span></li></ul>
+      </div>
+    </article>
+    <article class="project-card" id="agendaflow" data-reveal="3">
+      <div class="project-cover cover-nexora" aria-hidden="true"><div class="project-window"><span></span><span></span><span></span></div><div class="project-cover-center"><span class="project-symbol">A</span><span class="project-cover-line"></span><span class="project-cover-line short"></span></div></div>
+      <div class="project-content">
+        <div class="project-overline"><span class="project-status is-prototype">Em desenvolvimento</span><span class="project-type">Aplicação web local</span></div>
+        <h2>AgendaFlow — gestão de marcações</h2>
+        <p>Protótipo em Go com API HTTP, interface web e base de dados SQLite para registar, listar e apagar marcações. Projeto de aprendizagem, ainda sem autenticação nem preparação para produção.</p>
+        <div class="project-tech-label" data-i18n="p_tags">Tecnologias</div>
+        <ul class="project-tags" role="list"><li><img src="assets/icons/go.svg" alt="" width="18" height="18" loading="lazy"><span>Go</span></li><li><img src="assets/icons/html5.svg" alt="" width="18" height="18" loading="lazy"><span>HTML</span></li><li><img src="assets/icons/css3.svg" alt="" width="18" height="18" loading="lazy"><span>CSS</span></li><li><img src="assets/icons/javascript.svg" alt="" width="18" height="18" loading="lazy"><span>JavaScript</span></li><li><img src="assets/icons/sqlite.svg" alt="" width="18" height="18" loading="lazy"><span>SQLite</span></li></ul>
+      </div>
+    </article>
+    <article class="project-card" id="nexora" data-reveal="3">
+      <div class="project-cover cover-nexora" aria-hidden="true">
+        <div class="project-window"><span></span><span></span><span></span></div>
+        <div class="project-cover-center"><span class="project-symbol">N.</span><span class="project-cover-line"></span><span class="project-cover-line short"></span></div>
+      </div>
+      <div class="project-content">
+        <div class="project-overline"><span class="project-status is-prototype" data-i18n="p_prototype">Protótipo</span><span class="project-type" data-i18n="p_nexora_type">Website multilíngue</span></div>
+        <h2 data-i18n="p_nexora_title">Nexora Studio — site institucional</h2>
+        <p data-i18n="p_nexora_desc">Protótipo de site com várias páginas para apresentar serviços, loja, contacto e informações de segurança. Inclui estrutura de tradução para português, inglês, francês e espanhol.</p>
+        <div class="project-tech-label" data-i18n="p_tags">Tecnologias</div>
+        <ul class="project-tags" role="list"><li><img src="assets/icons/html5.svg" alt="" width="18" height="18" loading="lazy"><span>HTML</span></li><li><img src="assets/icons/css3.svg" alt="" width="18" height="18" loading="lazy"><span>CSS</span></li><li><img src="assets/icons/javascript.svg" alt="" width="18" height="18" loading="lazy"><span>JavaScript</span></li><li><img src="assets/icons/i18n.svg" alt="" width="18" height="18" loading="lazy"><span>i18n</span></li></ul>
+      </div>
+    </article>
+  </div>
+  <aside class="projects-note" data-i18n="p_note">Os projetos apresentados são trabalhos pessoais. As descrições refletem os ficheiros enviados; algumas funcionalidades dependem da configuração e dos serviços externos utilizados.</aside>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© <span id="year">2026</span> Toman Store</span>
+    <div class="footer-links">
+      <a href="contato.html" data-i18n="b_quote">Pedir orçamento</a>
+      <a href="seguranca.html#privacidade" data-i18n="footer_legal">Privacidade e termos</a>
+    </div>
+  </div>
+</footer>
+<script src="js/preferencias.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

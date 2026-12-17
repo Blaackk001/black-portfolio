@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17151a">
+<title>Contato | Toman Store</title>
+<meta name="description" content="Peça um orçamento para o seu site, app, bot ou jogo.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body data-page="contact">
+<header><div class="nav"><a class="logo" href="index.html">Toman<span>.</span>Store</a><nav class="primary-nav"><a href="index.html" data-i18n="n_home">Início</a><a href="loja.html" data-i18n="n_shop">Loja</a><a href="projetos.html" data-i18n="n_projects">Projetos</a><a href="servicos.html" data-i18n="n_serv">Serviços</a><a href="sobre.html" data-i18n="n_about">Sobre</a><a href="seguranca.html" data-i18n="n_sec">Segurança</a><a href="contato.html" data-i18n="n_contact">Contato</a></nav>
+<select id="lang" class="lang" aria-label="Language"><option value="pt">Português</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro">
+  <svg class="theme-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 15.2A9 9 0 0 1 8.8 3.2 9 9 0 1 0 20.8 15.2Z"/></svg>
+  <svg class="theme-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button></div></header>
+<main>
+  <h1 class="page-title" data-i18n="n_contact">Contato</h1>
+  <p class="page-lead" data-i18n="contact_intro">Conte o que você quer criar ou acompanhe meu trabalho nas redes.</p>
+  <article class="profile-card contact-profile" data-reveal aria-labelledby="contact-name">
+    <div class="contact-person">
+      <div class="profile-cover" aria-hidden="true"></div>
+      <div class="profile-body">
+        <img class="profile-photo" data-profile-photo src="assets/perfil.webp" width="120" height="120" alt="">
+        <h2 id="contact-name" data-profile-field data-profile-text="nick">Black</h2>
+        <p class="profile-role" lang="en">Software Developer | C# &amp; .NET Enthusiast</p>
+      </div>
+    </div>
+    <ul class="contact-channels" role="list">
+      <li class="channel-row">
+        <span class="contact-icon is-discord"><img src="assets/icons/discord.svg" alt="" width="25" height="25"></span>
+        <div class="channel-content"><span class="contact-label">Discord</span><a class="text-link channel-link" data-contact-link="discord" hidden target="_blank" rel="noopener noreferrer"><span>784832679552090142</span><span class="channel-action">Abrir perfil <span aria-hidden="true">↗</span></span></a></div>
+      </li>
+      <li class="channel-row">
+        <span class="contact-icon is-mail"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#letter"/></svg></span>
+        <div class="channel-content"><span class="contact-label">Email</span><a class="text-link channel-link" data-contact-link="email" hidden><span data-email-address></span><span class="channel-action">Enviar mensagem <span aria-hidden="true">↗</span></span></a></div>
+      </li>
+      <li class="channel-row">
+        <span class="contact-icon"><img src="assets/icons/linkedin.svg" alt="" width="25" height="25"></span>
+        <div class="channel-content"><span class="contact-label">LinkedIn</span><span class="contact-muted">Perfil ainda não configurado</span></div>
+      </li>
+      <li class="channel-row">
+        <span class="contact-icon"><img src="assets/icons/github.svg" alt="" width="25" height="25"></span>
+        <div class="channel-content"><span class="contact-label">GitHub</span><span class="contact-muted">Perfil ainda não configurado</span></div>
+      </li>
+    </ul>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© <span id="year">2026</span> Toman Store</span>
+    <div class="footer-links">
+      <a href="contato.html" data-i18n="b_quote">Pedir orçamento</a>
+      <a href="seguranca.html#privacidade" data-i18n="footer_legal">Privacidade e termos</a>
+      <button type="button" id="cookie-settings" aria-controls="cookie-panel" aria-expanded="false" data-i18n="cookie_settings" hidden>Preferências de cookies</button>
+    </div>
+  </div>
+</footer>
+<script src="js/preferencias.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/perfil.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

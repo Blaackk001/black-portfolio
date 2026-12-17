@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17151a">
+<title>Serviços | Toman Store</title>
+<meta name="description" content="Competências e processo de trabalho: da conversa à entrega.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body data-page="serv">
+<header><div class="nav"><a class="logo" href="index.html">Toman<span>.</span>Store</a><nav class="primary-nav"><a href="index.html" data-i18n="n_home">Início</a><a href="loja.html" data-i18n="n_shop">Loja</a><a href="projetos.html" data-i18n="n_projects">Projetos</a><a href="servicos.html" data-i18n="n_serv">Serviços</a><a href="sobre.html" data-i18n="n_about">Sobre</a><a href="seguranca.html" data-i18n="n_sec">Segurança</a><a href="contato.html" data-i18n="n_contact">Contato</a></nav>
+<select id="lang" class="lang" aria-label="Language"><option value="pt">Português</option><option value="en">English</option><option value="fr">Français</option><option value="es">Español</option></select><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo escuro">
+  <svg class="theme-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 15.2A9 9 0 0 1 8.8 3.2 9 9 0 1 0 20.8 15.2Z"/></svg>
+  <svg class="theme-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></svg>
+</button></div></header>
+<main class="studio-page">
+  <h1 class="page-title" data-i18n="s_h">Serviços e competências</h1>
+  <section class="process" aria-labelledby="process-title">
+    <div class="process-heading">
+      <h2 id="process-title" data-i18n="process_title">Do pedido à entrega</h2>
+      <button class="btn alt" type="button" data-process-play hidden><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#play"/></svg><span data-i18n="process_play">Ver o processo</span></button>
+    </div>
+    <div class="process-stage" data-reveal>
+      <div class="process-meter" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="process-scene" id="process-brief" data-scene>
+        <div class="stage-visual scene-brief" aria-hidden="true">
+          <div class="message-visual"><i></i><i></i></div>
+          <div class="message-visual reply"><i></i><i></i></div>
+          <div class="scene-pointer"></div>
+        </div>
+        <div class="scene-text"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#chat"/></svg><h3 data-i18n="scene_brief">Seu pedido chega</h3><p data-i18n="scene_brief_text">Alinhamos o que você quer construir e combinamos o escopo.</p></div>
+      </div>
+      <div class="process-scene" id="process-build" data-scene hidden>
+        <div class="stage-visual scene-build" aria-hidden="true">
+          <div class="editor-visual"><div class="window-bar"><i></i><i></i><i></i></div><code><i></i><i></i><i></i><i></i><b></b></code></div>
+          <div class="scene-pointer"></div>
+        </div>
+        <div class="scene-text"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#code"/></svg><h3 data-i18n="scene_build">A ideia vira código</h3><p data-i18n="scene_build_text">Construímos a primeira versão e revisamos o código.</p></div>
+      </div>
+      <div class="process-scene" id="process-test" data-scene hidden>
+        <div class="stage-visual scene-test" aria-hidden="true">
+          <div class="test-visual"><div><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#check"/></svg><i></i></div><div><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#check"/></svg><i></i></div><div><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#check"/></svg><i></i></div></div>
+          <div class="scene-pointer"></div>
+        </div>
+        <div class="scene-text"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#test"/></svg><h3 data-i18n="scene_test">Testamos e validamos</h3><p data-i18n="scene_test_text">Conferimos os fluxos principais antes de fechar a entrega.</p></div>
+      </div>
+      <div class="process-scene" id="process-delivery" data-scene hidden>
+        <div class="stage-visual scene-delivery" aria-hidden="true">
+          <div class="delivery-visual"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#box"/></svg></div><div class="delivery-check"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#check"/></svg></div>
+        </div>
+        <div class="scene-text"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#box"/></svg><h3 data-i18n="scene_delivery">Projeto em suas mãos</h3><p data-i18n="scene_delivery_text">Você recebe os arquivos combinados, instruções e suporte inicial.</p></div>
+      </div>
+    </div>
+    <ol class="process-steps" role="list">
+      <li data-reveal="1">
+        <button class="process-step" type="button" data-step aria-labelledby="step-name-1" aria-describedby="step-copy-1" aria-controls="process-brief" disabled>
+          <span class="step-name"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#chat"/></svg><span id="step-name-1" data-i18n="t1h">1. Conversa</span></span>
+          <span class="step-copy" id="step-copy-1" data-i18n="t1p">Percebemos o que precisa e o que é viável.</span>
+        </button>
+      </li>
+      <li data-reveal="2">
+        <button class="process-step" type="button" data-step aria-labelledby="step-name-2" aria-describedby="step-copy-2" aria-controls="process-build" disabled>
+          <span class="step-name"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#code"/></svg><span id="step-name-2" data-i18n="t2h">2. Criação</span></span>
+          <span class="step-copy" id="step-copy-2" data-i18n="t2p">Desenvolvemos com IA e revemos cada parte.</span>
+        </button>
+      </li>
+      <li data-reveal="3">
+        <button class="process-step" type="button" data-step aria-labelledby="step-name-3" aria-describedby="step-copy-3" aria-controls="process-test" disabled>
+          <span class="step-name"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#test"/></svg><span id="step-name-3" data-i18n="t3h">3. Testes</span></span>
+          <span class="step-copy" id="step-copy-3" data-i18n="t3p">Testamos funcionalidades e verificamos falhas.</span>
+        </button>
+      </li>
+      <li data-reveal="4">
+        <button class="process-step" type="button" data-step aria-labelledby="step-name-4" aria-describedby="step-copy-4" aria-controls="process-delivery" disabled>
+          <span class="step-name"><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#box"/></svg><span id="step-name-4" data-i18n="t4h">4. Entrega</span></span>
+          <span class="step-copy" id="step-copy-4" data-i18n="t4p">Entregamos com instruções claras e suporte inicial.</span>
+        </button>
+      </li>
+    </ol>
+  </section>
+  <section class="skill-section" aria-labelledby="skill-title">
+    <h2 id="skill-title" data-i18n="skills_title">Competências</h2>
+    <div class="skill-groups">
+      <div class="skill-group" data-reveal>
+        <h3 data-i18n="skill_tech">Tecnologias</h3>
+        <ul class="skills-list" role="list">
+          <li><img src="assets/icons/csharp.svg" alt="" width="26" height="26" loading="lazy"><span>C#</span></li>
+          <li><img src="assets/icons/dot-net.svg" alt="" width="26" height="26" loading="lazy"><span>.NET</span></li>
+          <li><img src="assets/icons/python.svg" alt="" width="26" height="26" loading="lazy"><span>Python</span></li>
+          <li><img src="assets/icons/discord.svg" alt="" width="26" height="26" loading="lazy"><span>Discord API</span></li>
+          <li><img src="assets/icons/html5.svg" alt="" width="26" height="26" loading="lazy"><span>HTML5</span></li>
+          <li><img src="assets/icons/css3.svg" alt="" width="26" height="26" loading="lazy"><span>CSS3</span></li>
+          <li><img src="assets/icons/javascript.svg" alt="" width="26" height="26" loading="lazy"><span>JavaScript</span></li>
+          <li><img src="assets/icons/php.svg" alt="" width="26" height="26" loading="lazy"><span>PHP</span></li>
+          <li><img src="assets/icons/mysql.svg" alt="" width="26" height="26" loading="lazy"><span>MySQL</span></li>
+          <li><img src="assets/icons/go.svg" alt="" width="26" height="26" loading="lazy"><span>Go · em aprendizagem</span></li>
+        </ul>
+      </div>
+      <div class="skill-group" data-reveal="2">
+        <h3 data-i18n="skill_method">Método de trabalho</h3>
+        <ul class="skills-list" role="list">
+          <li><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#pen"/></svg><span data-i18n="sk1">Design de interface</span></li>
+          <li><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#test"/></svg><span data-i18n="sk2">Testes e revisão</span></li>
+          <li><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#lock"/></svg><span data-i18n="sk3">Segurança básica</span></li>
+          <li><svg class="ui-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="assets/icons/interface.svg#brackets"/></svg><span data-i18n="sk4">Desenvolvimento com IA</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© <span id="year">2026</span> Toman Store</span>
+    <div class="footer-links">
+      <a href="contato.html" data-i18n="b_quote">Pedir orçamento</a>
+      <a href="seguranca.html#privacidade" data-i18n="footer_legal">Privacidade e termos</a>
+      <button type="button" id="cookie-settings" aria-controls="cookie-panel" aria-expanded="false" data-i18n="cookie_settings" hidden>Preferências de cookies</button>
+    </div>
+  </div>
+</footer>
+<script src="js/preferencias.js" defer></script>
+<script src="js/i18n.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/studio.js" defer></script>
+</body>
+</html>
